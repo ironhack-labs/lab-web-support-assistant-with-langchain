@@ -1,0 +1,27 @@
+1. Devoluciones generales: los clientes pueden devolver productos durante los 30 dias naturales posteriores a la entrega, siempre que el producto este sin usar, completo y en su embalaje original.
+
+2. Productos defectuosos: si un producto llega defectuoso o danado, el cliente debe contactar con soporte en un plazo maximo de 7 dias desde la entrega y adjuntar fotografias del articulo y del embalaje.
+
+3. Reembolsos: los reembolsos aprobados se procesan al metodo de pago original en un plazo de 5 a 10 dias laborables desde la recepcion y revision del producto devuelto.
+
+4. Reembolsos parciales: soporte puede aplicar reembolsos parciales cuando el producto tiene danos menores, faltan accesorios no esenciales o el cliente acepta conservar el articulo con compensacion.
+
+5. Cambios: los cambios por talla, color o variante estan disponibles durante 30 dias desde la entrega si hay stock disponible. Si no hay stock, se ofrecera reembolso o credito en tienda.
+
+6. Envio estandar: los pedidos con envio estandar se entregan normalmente en 3 a 5 dias laborables desde la confirmacion del pago.
+
+7. Envio express: el envio express se entrega normalmente en 24 a 48 horas laborables. No se garantizan entregas express en fines de semana o festivos locales.
+
+8. Costes de envio: los pedidos superiores a 50 euros tienen envio estandar gratuito. Para pedidos inferiores, el coste de envio estandar es de 4,99 euros.
+
+9. Pedidos retrasados: si un pedido supera la fecha estimada de entrega por mas de 3 dias laborables, soporte debe revisar el estado logistico y puede ofrecer un cupon de compensacion.
+
+10. Cancelaciones: un pedido puede cancelarse sin coste mientras su estado sea pendiente o en preparacion. Una vez enviado, el cliente debe esperar la entrega e iniciar una devolucion.
+
+11. Garantia: todos los productos tienen garantia legal de 3 anos frente a defectos de fabricacion. La garantia no cubre desgaste normal, mal uso o danos accidentales.
+
+12. Facturas: el cliente puede solicitar factura desde soporte indicando el ID del pedido y sus datos fiscales. La factura se enviara por correo electronico en un plazo de 2 dias laborables.
+
+13. Privacidad: soporte solo puede compartir informacion de un pedido si el cliente proporciona el ID del pedido y confirma el correo electronico asociado.
+
+14. Escalado: los casos con quejas formales, amenazas legales, fraude, cobros duplicados o incidencias repetidas deben escalarse a un agente humano.

@@ -1,0 +1,10 @@
+chromadb
+fastapi
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-text-splitters
+langgraph
+python-dotenv
+uvicorn[standard]
