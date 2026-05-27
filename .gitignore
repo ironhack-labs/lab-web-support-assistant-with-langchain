@@ -1,0 +1,63 @@
+# ==========================================
+# 1. Entornos Virtuales (¡Crucial!)
+# ==========================================
+# No queremos subir las librerías instaladas (los gigas de ChromaDB, FastAPI, etc.)
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# 2. Configuración y Secretos (Seguridad)
+# ==========================================
+# Aquí guardas tus API Keys reales de OpenAI. ¡NUNCA deben ir a GitHub!
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# 3. Bases de Datos Locales / Vectoriales
+# ==========================================
+# Evita subir los vectores que generó ChromaDB en local
+chroma_db/
+.chroma/
+
+# ==========================================
+# 4. Archivos temporales de Python
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+doc/_build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 5. Archivos del Sistema Operativo o Editores
+# ==========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
